@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=210&section=header&text=Obfuscator&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=AES-256%20(Fernet)%20File%20Encryption%20%26%20Integrity%20Utility&descAlignY=58&descSize=16" width="100%" alt="Obfuscator Banner"/>
+<img src="docs/banner.svg" width="100%" alt="Obfuscator Banner"/>
 
 <p>
   <strong>A lightweight Python CLI utility that protects files into an authenticated <code>.obf</code> container using PBKDF2-SHA256 (480,000 iterations), Fernet encryption, and SHA-256 integrity checks.</strong>
@@ -136,6 +136,6 @@ Distributed under the **MIT License**.
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>
